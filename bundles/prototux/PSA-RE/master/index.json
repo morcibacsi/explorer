@@ -1,0 +1,19 @@
+{
+ "format": 1,
+ "parser": 1,
+ "commit": "b4f092cdd1f8001bb20d1d11861ddaf6c6c76ef2",
+ "tree": "f93f29c0a087d0a3df854f92ed04fb9f99285382",
+ "built": "2026-12-10T09:28:54.763Z",
+ "parts": {
+  "core": {
+   "file": "core.json.gz",
+   "files": 3569,
+   "bytes": 9809292
+  },
+  "diag": {
+   "file": "diag.json.gz",
+   "files": 20876,
+   "bytes": 11198966
+  }
+ }
+}
